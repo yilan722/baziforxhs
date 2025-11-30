@@ -1,0 +1,5 @@
+{
+  "name": "BaZi Daily Fortune Agent",
+  "description": "A specialized agent that generates daily BaZi (Four Pillars) horoscopes for all 20 Day Master variations (10 Stems x Strong/Weak).",
+  "requestFramePermissions": []
+}
